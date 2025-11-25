@@ -4,6 +4,8 @@ Resumen
 -------
 Este repositorio contiene el material para la Práctica 4: implementación de un generador de señal y un osciloscopio básico usando un ESP32. Incluye sketches para la plataforma Arduino (ESP32) y scripts en Python para visualización y utilidades.
 
+Video del montaje físico: https://www.youtube.com/watch?v=Tjys7M0jkrA
+
 Estructura del repositorio
 --------------------------
 - `Osciloscopio_ESP32.ino` — Sketch principal (Arduino) que implementa el comportamiento tipo osciloscopio en el ESP32.
